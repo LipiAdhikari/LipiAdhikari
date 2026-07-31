@@ -8,21 +8,6 @@
   <b>BIM Student | Full-Stack Developer in Progress | Building, Learning & Turning Ideas into Real-World Projects 🚀</b>
 </p>
 
-<p align="center">
-  <a href="https://github.com/LipiAdhikari">
-    <img src="https://img.shields.io/badge/GitHub-LipiAdhikari-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://linkedin.com/in/lipi-adhikari-48101a413">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/_x.lipi.x_">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="mailto:lipiadhikari66@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
 ---
 
 ## 💫 About Me
@@ -117,9 +102,9 @@ A responsive travel website created to explore destinations and present tourism 
 
 A project created to practice programming fundamentals, data management, and problem-solving while building a practical student management solution.
 
-**Tech:** C
+**Tech:** Frontend
 
-🔗**Live Project:** https://explore-world-kohl.vercel.app/
+🔗**Live Project:** https://mywebsite-alpha-liard.vercel.app/
 ---
 
 ### 📌 More Projects Coming Soon...
@@ -145,35 +130,6 @@ A project created to practice programming fundamentals, data management, and pro
 
 ---
 
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=LipiAdhikari&theme=darkhub&no-frame=true&no-bg=true&margin-w=5" />
-</p>
-
----
-
-## 📈 My Developer Journey
-
-```text
-       🌱 Learning
-           ↓
-      💻 Building
-           ↓
-      🐛 Debugging
-           ↓
-      🧠 Learning Again
-           ↓
-      🚀 Building Better
-           ↓
-        ✨ Growing
-```
-
-> I'm not trying to know everything.
->
-> I'm trying to **learn something new, build something better, and become a little better developer every day.**
-
----
 
 ## 🌐 Let's Connect
 
