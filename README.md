@@ -81,8 +81,8 @@ A platform concept connecting customers with local artisans, sellers, farmers, a
 A responsive travel site for exploring destinations and browsing tourism experiences through a clean, user-friendly interface.
 `HTML` `CSS` `JavaScript`
 
-### 🎓 [Student Management System](https://mywebsite-alpha-liard.vercel.app/)
-A project built to practice programming fundamentals, data handling, and problem-solving through a practical student management workflow.
+### 🎓 [College Demo Website](https://mywebsite-alpha-liard.vercel.app/)
+A project built to practice programming fundamentals, data handling, and problem-solving through a practical understanding.
 `HTML` `CSS` `JavaScript`
 
 > 🚧 More projects on the way — currently building and learning.
