@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Lipi Adhikari 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=Full-Stack+Developer+%C2%B7+Laravel+%C2%B7+React;Software+Developer+Intern+%40+Modulifyr;Building+web+apps+for+real+Nepali+use+cases+%F0%9F%87%B3%F0%9F%87%B5" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=Aspiring+Full-Stack+Developer;BIM+Student+%C2%B7+Software+Developer+Intern;Building+web+apps+for+real+Nepali+use+cases+%F0%9F%87%B3%F0%9F%87%B5" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -15,11 +15,11 @@
 
 ## About me
 
-I'm a full-stack developer from **Pokhara, Nepal**, and a BIM student at Kanya Campus (GPA 3.98+). I build database-driven web apps that solve local problems: a school platform with four role-based portals, a rent ledger that works with Bikram Sambat dates, and an online store for Nepali crafts.
+I'm an aspiring full-stack developer from **Pokhara, Nepal**, and a BIM student at Kanya Campus (GPA 3.98+). I build database-driven web apps that solve local problems: a school platform with four role-based portals, a rent ledger that works with Bikram Sambat dates, and an online store for Nepali crafts.
 
 - 💼 **Now:** Software Developer Intern at [Modulifyr](https://modulifyr.com), working on client projects with Next.js, React and TypeScript
 - 🔨 **Building:** ResQ Nepal, an emergency and disaster-response platform
-- 🌱 **Learning:** AI and LLM APIs, AI chatbots, prompt engineering
+- 🌱 **Learning:** Python, AI and LLM APIs, AI chatbots
 - 🤝 **Open to:** remote full-stack or frontend internships and freelance work
 
 ---
@@ -43,7 +43,7 @@ I'm a full-stack developer from **Pokhara, Nepal**, and a BIM student at Kanya C
 <img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,bootstrap" />
 
 **Backend & databases**<br>
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,mysql,mongodb" />
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,python,mysql,mongodb" />
 
 **Tools & deployment**<br>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vite,vercel,netlify,postman" />
